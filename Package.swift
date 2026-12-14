@@ -4,7 +4,7 @@ import PackageDescription
 // Same sources and public headers as Minizip 1.0.0 podspec
 let package = Package(
     name: "Minizip",
-    platforms: [.iOS(.v12), .macOS(.v10_13), .tvOS(.v12), .watchOS(.v4)],
+    platforms: [.iOS(.v12), .macOS(.v10_13), .tvOS(.v12), .watchOS(.v9)],
     products: [
         .library(name: "Minizip", targets: ["Minizip"])
     ],
