@@ -4,6 +4,33 @@ Minizip framework wrapper for iOS, OSX, tvOS, and watchOS. Based on [nmoinvaz/mi
 
 ## Installation
 
+### Swift Package Manager
+
+In Xcode, choose **File › Add Package Dependencies…** and enter:
+
+```
+https://github.com/dexman/Minizip
+```
+
+Or add it to the `dependencies` of your `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/dexman/Minizip", branch: "master")
+]
+```
+
+Then add the product to your target:
+
+```swift
+.target(
+    name: "MyTarget",
+    dependencies: [
+        .product(name: "Minizip", package: "Minizip")
+    ]
+)
+```
+
 ### Carthage
 
 [Carthage](https://github.com/carthage/carthage) is the recommended way to install Minizip. Add the following to your Cartfile:
